@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CFG to CNF Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CFG → CNF Converter</h1>
+    <p>Theory of Computation Mini Project</p>
+    <p>Convert Context Free Grammar into Chomsky Normal Form</p>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Grammar Input</h2>
+        <p>Enter your CFG productions below:</p>
+
+        <textarea id="grammar" rows="7"
+        placeholder="S -> aAB | B&#10;A -> aA | ε&#10;B -> bB | b"></textarea>
+
+        <button onclick="convertGrammar()">Convert to CNF</button>
+
+<button onclick="loadExample()">Load Example</button>
+
+<button class="clear" onclick="clearGrammar()">Reset</button>
+    </section>
+
+    <section class="card">
+        <h2>Conversion Steps</h2>
+        <div id="steps">
+            <p>Your conversion steps will appear here.</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Final CNF Grammar</h2>
+        <div id="result">
+            Your final grammar will appear here.
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>TOC Mini Project | CFG to CNF Converter</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
