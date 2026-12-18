@@ -309,13 +309,14 @@ function clearGrammar() {
     document.getElementById("result").textContent =
 function loadExample() {
     document.getElementById("grammar").value =
-`S -> aA | b
-A -> aA | a`;
+`S -> AB
+A -> aA | a
+B -> bB | b`;
 
     document.getElementById("steps").textContent =
         "Example grammar loaded. Click Convert to CNF.";
 
     document.getElementById("result").textContent =
         "Your final grammar will appear here.";
-}        
+}
 }
